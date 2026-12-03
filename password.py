@@ -1,2 +1,2 @@
-def check_password(pw):
-    return len(pw) >= 12
+def check_password(pwd):
+    return len(pwd) >= 10
